@@ -1,3 +1,7 @@
+[![Title card](title-card.png)](https://github.com/musclehed03)
+
+[github.com/musclehed03](https://github.com/musclehed03) · [dollhousedeviants.com](https://dollhousedeviants.com)
+
 # Reddit Boy 2
 
 Game two of the Reddit Boy series — the sequel. Separate game, changed up, same soul.
